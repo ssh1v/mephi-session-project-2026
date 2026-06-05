@@ -1,0 +1,8 @@
+  File: /data/mephi-web
+  size: 4096      	Blocks: 8          IO Block: 4096   directory
+Device: fd11h/64785d	Inode: 2           Links: 3
+Access: (2775/drwxrwsr-x)  Uid: ( 1001/mephi-admin)   Gid: ( 1002/mephi-devs)
+Access: 2026-06-05 15:35:56.353898039 +0300
+Modify: 2026-06-05 15:35:45.248006018 +0300
+Change: 2026-06-05 15:35:45.248006018 +0300
+ Birth: 2026-06-05 15:25:07.000000000 +0300

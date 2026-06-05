@@ -1,0 +1,1 @@
+drwxrwsr-x 3 mephi-admin mephi-devs 4096 Jun  5 15:35 /data/mephi-web
